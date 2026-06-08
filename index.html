@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ReWear • ჩემი კარადა</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo"> ReWear • ჩემი კარადა </div>
+        <p class="subtitle">მეორადი და ახალი ტანსაცმლის ონლაინ მაღაზია</p>
+        <a href="#catalog" class="scroll-btn">ნახე კატალოგი ✨</a>
+    </header>
+
+    <section class="filter-panel">
+    <div class="filter-group">
+        <label>კატეგორია:</label>
+        <select id="filterCategory">
+            <option value="all">ყველა</option>
+            <option value="dress">კაბა</option>
+            <option value="jacket">ქურთუკი/ჟაკეტი</option>
+            <option value="pants">შარვალი</option>
+        </select>
+    </div>
+
+    <div class="filter-group">
+        <label>მდგომარეობა:</label>
+        <select id="filterCondition">
+            <option value="all">ყველა</option>
+            <option value="new">ახალი</option>
+            <option value="used">Pre-Loved</option>
+        </select>
+    </div>
+
+    <div class="filter-group">
+        <label>დალაგება:</label>
+        <select id="sortPrice">
+            <option value="default">სტანდარტული</option>
+            <option value="asc">ფასი: ზრდადობით ⬆️</option>
+            <option value="desc">ფასი: კლებადობით ⬇️</option>
+        </select>
+    </div>
+</section>
+
+   <main id="catalog"  class="products-container"></main>
+   
+   <div id="photoModal" class="modal">
+    <span class="close-modal">&times;</span>
+    
+    <div class="modal-container">
+        <img class="modal-content" id="imgFull">
+        
+        <div id="modalThumbs" class="modal-thumbs"></div>
+    </div>
+</div>
+
+<script src="products.js"></script>
+    <script src="script.js"></script>
+
+    
+</body>
+</html>
