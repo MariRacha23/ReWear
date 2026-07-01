@@ -1,47 +1,69 @@
 const products = [
     {
         id: 1,
-        title: "კოპლებიანი საზაფხულო კაბა",
+        title: "ცისფერი შორგი კაბა",
         category: "dress",
-        condition: "new",
-        conditionText: "ახალი (მარკით)",
-        price: 45,
-        size: "M",
-        mainImage: "./imgs/images.jpeg",
-        allImages: "./imgs/images.jpeg, ./imgs/images.jpeg, ./imgs/images.jpeg"
+        condition: "used",
+        conditionText: "Pre-Loved",
+        price: 20,
+        size: "S",
+        mainImage: "./imgs/ცისფერიშორტიკაბა.jpeg ",
+        allImages: "./imgs/cisferikabashorti.jpeg "
     },
     {
         id: 2,
-        title: "ვინტაჟური ჯინსის ქურთუკი",
-        category: "jacket",
+        title: "ცისფერი სარაფანი",
+        category: "dress",
         condition: "used",
         conditionText: "Pre-Loved",
         price: 30,
-        size: "L",
-        mainImage: "./imgs/recolour1_4_dedf0f90-9e16-4d10-ae8b-2264522da33a.webp",
-        allImages: "./imgs/YYZL481_Fuchsia_2.webp, ./imgs/recolour1_4_dedf0f90-9e16-4d10-ae8b-2264522da33a.webp"
+        size: "S",
+        mainImage: "./imgs/cisferisarafani3.jpeg",
+        allImages: "./imgs/cisferisarafani1.jpeg, ./imgs/cisferisarafani2.jpeg, ./imgs/cisferisarafanisმარკა.jpeg"
     },
         {
         id: 3,
-        title: "კოპლებიანი საზაფხულო კაბა",
-        category: "dress",
-        condition: "new",
-        conditionText: "ახალი (მარკით)",
+        title: "ჯინსის შორტები",
+        category: "Shorts",
+        condition: "used",
+        conditionText: "Pre-Loved",
         price: 20,
-        size: "L",
-        mainImage: "./imgs/images.jpeg",
-        allImages: "./imgs/images.jpeg, ./imgs/images.jpeg, ./imgs/images.jpeg"
+        size: "S",
+        mainImage: "./imgs/ჯინსისშორტებიწინამხრიდან.jpeg",
+        allImages: "./imgs/jinsisshortismarka.jpeg, ./imgs/junsis Sorti.jpeg"
     },
     {
         id: 4,
-        title: "ვინტაჟური ჯინსის ქურთუკი",
-        category: "jacket",
+        title: "კლეჩატი მოკლე კაბა",
+        category: "dress",
         condition: "used",
         conditionText: "Pre-Loved",
-        price: 100,
-        size: "S",
-        mainImage: "./imgs/recolour1_4_dedf0f90-9e16-4d10-ae8b-2264522da33a.webp",
-        allImages: "./imgs/YYZL481_Fuchsia_2.webp, ./imgs/recolour1_4_dedf0f90-9e16-4d10-ae8b-2264522da33a.webp"
+        price: 15,
+        size: "L",
+        mainImage: "./imgs/klechatimoklekaba2.jpeg",
+        allImages: "./imgs/klechatimoklekaba.jpeg, ./imgs/klechatimoklekaba3.jpeg, ./imgs/კლეჩატი კაბის-მარკა.jpeg, ./imgs/კლეჩატიკაბა4.jpeg "
+    },
+    {
+        id: 5,
+        title: "კარიჩნი მოკლე კაბა",
+        category: "dress",
+        condition: "used",
+        conditionText: "Pre-Loved",
+        price: 15,
+        size: "M",
+        mainImage: "./imgs/karichnikabaplisebit2.jpeg",
+        allImages: "./imgs/karichnikabaplisebit1.jpeg, ./imgs/კარიჩნიკაბა.jpeg, ./imgs/კარიჩნიმოკლეკაბისმარკა.jpeg"
+    },
+    {
+         id: 6,
+        title: "წითელი ტყავის კაბა",
+        category: "dress",
+        condition: "new",
+        conditionText: "ახალი (მარკით)",
+        price: 15,
+        size: "M",
+        mainImage: "./imgs/witelimoklebolokaba.jpeg ",
+        allImages: "./imgs/witelikabismarka.jpeg, ./imgs/წითელიტყავისკაბა.jpeg, ./imgs/წითელიტყავისკაბა2.jpeg"
     }
     
 ];
